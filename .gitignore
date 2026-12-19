@@ -3,7 +3,15 @@
 /node_modules
 /build
 results
+results_resource
 reference
+
+# local scratch files
+explain-groupby.txt
+rekap_penelitian_orm_benchmark.md
+schedule_resource.csv
+scripts/make_schedule-rev.py
+scripts/run-benchmark-rev.sh
 
 # TypeScript build cache
 *.tsbuildinfo
